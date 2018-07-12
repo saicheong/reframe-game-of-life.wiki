@@ -3,14 +3,10 @@ The [Shadow CLJS](http://shadow-cljs.org) is a ClojureScript to Javascript
 compiler with a focus on simplicity and ease of use.
 
 To install Shadow CLJS, you will need:
-* [node.js]
-* [npm] or [yarn]
-* Java SDK (Version 8) from [OpenJDK] or [Oracle]
-[node.js]: https://nodejs.org/
-[npm]: https://www.npmjs.com/
-[yarn]: https://www.yarnpkg.com/
-[OpenJDK]: http://openjdk.java.net/install/
-[Oracle]: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* [node.js](https://nodejs.org/)
+* [npm](https://www.npmjs.com/) or [yarn](https://www.yarnpkg.com/)
+* Java SDK (Version 8) from [OpenJDK](http://openjdk.java.net/install/)
+or [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 This [browser example](https://github.com/shadow-cljs/quickstart-browser)
 should get you started on using it for compiling ClojureScript for the browser.
